@@ -24,7 +24,7 @@ without using JavaScript and create a clean, user-friendly UI.
 ## Screenshot
 
 ### Contact Form Preview
-![Contact Form Screenshot](Screenshot-output.png)
+![Contact Form Screenshot](./task-5-html-contact-form/ss5.png)
 
 > 📌 *Screenshot shows the final styled contact form with validation.*
 
